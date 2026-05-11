@@ -355,7 +355,7 @@ def main():
     jq.run_daily(
         reminder_weekly,
         time=datetime.strptime("09:00", "%H:%M").time().replace(tzinfo=TZ),
-        days=(0,),  # Monday
+        days=(0,),  # Monday 
     )
 
     # Тестостерон — понедельник и четверг 09:00
